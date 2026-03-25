@@ -14,14 +14,21 @@ Sous ce principe, il faut une biochimie capable de le produire. Celle de Vitoxis
 
 ```
 fondations/
-├── regles-de-base.md        ← Les règles fondamentales du système VX-VG
-├── systeme-solaire.md        ← L'étoile Viridan, la planète Vitoxis
-├── abiogenese.md             ← L'origine de la vie sur Vitoxis
-├── systeme-genetique.md      ← La vanadine, la réplication, le code génétique
-├── chimiotaxie.md            ← La chimiotaxie VX
-├── viridora-passif.md        ← La signature optique du vivant
-└── referentiel.md            ← Référentiel terminologique
+├── genese/
+│   ├── 00-systeme-solaire.md     ← L'étoile Viridan, la planète Vitoxis, le système
+│   ├── 00-systeme-genetique.md   ← La vanadine, la réplication, le code génétique
+│   ├── 01-Abiotique.md           ← De la chimie prébiotique aux premiers réplicateurs
+│   └── 02-Vitoxira.md            ← Du biologique au verrouillage universel VX-VG
+├── regles-de-base.md             ← Les règles fondamentales du système VX-VG
+├── chimiotaxie.md                ← La chimiotaxie VX
+├── viridora-passif.md            ← La signature optique du vivant
+└── referentiel.md                ← Référentiel terminologique
 ```
+
+### Fondations / Genèse
+
+Les documents numérotés `00-` sont des **spécifications** — ils décrivent le contexte (système solaire) et les mécanismes (système génétique V-Cu) indépendamment de la chronologie. Les documents `01-` et `02-` forment la **Chronique de la naissance de la Vie sur Vitoxis** — le récit chronologique de l'abiogenèse, de la fissure hydrothermale originelle au verrouillage universel du système VX-VG.
+
 
 ## État du projet
 
@@ -29,7 +36,7 @@ Ce dépôt est en cours de **refonte complète**. Le projet VITOXIS couvrait à 
 
 Je n'ai aucune formation scientifique. Ce projet est construit intégralement avec l'aide d'une IA (Claude) qui me sert de caisse de résonance, base de connaissances, rédacteur et aide à l'organisation. C'est aussi pour ça que les regards extérieurs — surtout critiques — sont précieux.
 
-Les fondations (système génétique, abiogenèse) sont en construction active. Le reste sera réintégré progressivement.
+Les fondations (système solaire, système génétique, genèse de la vie) sont en construction active. Le reste sera réintégré progressivement.
 
 ## Contribuer
 
